@@ -1,0 +1,107 @@
+body{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.top{
+    height: 200px;
+    background-image: url("images/bgsky3.jpg");
+    background-size: cover;
+    text-align: center;
+    color: darkblue;
+    position: relative;
+}
+.top > p:nth-child(odd){
+    font-size: 300%;
+    margin-top: 0;
+    font-style: italic;
+    font-weight: bold;
+}
+.top > p:nth-child(even){
+    font-weight: bold;
+    font-size: 240%;
+}
+.top > img{
+    position: absolute;
+    right: 250px;
+    top: 60px;
+}
+aside{
+    float: right;
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+aside > p{
+    color: #666666;
+    font-size: 90%;
+    padding: 10px;
+
+}
+aside > h3{
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 120%;
+
+}
+.main{
+    width: 75%;
+    padding: 10px;
+
+}
+.logo{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    float: left;
+}
+.introduction > p{
+    overflow: hidden;
+    margin: 20px 30px 20px 0;
+    text-align: justify;
+    color: black;
+    background-color: white;
+}
+.introduction > p > span{
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+.gallery{
+    background-color: #999999;
+    overflow: hidden;
+    padding: 10px;
+}
+.foto{
+    width: 180px;
+    height: 180px;
+    padding: 10px;
+    margin: 10px;
+    background-color: white;
+    float: left;
+    border: 1px dotted #999999;
+}
+.bottom{
+    clear: both;
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+}
+.block{
+    margin-left: 120px;
+    display: inline-block;
+}
+.bottom a{
+    color: white;
+    text-decoration: underline;
+}
+.bottom a:hover{
+    background-color: red;
+}
+.copyright{
+    text-align: center;
+    background-color: white;
+    color: black;
+}
